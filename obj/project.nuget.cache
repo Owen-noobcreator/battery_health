@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZM6MM+3dj5c=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\owenc\\battery_health\\battery_health.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\owenc\\.nuget\\packages\\system.codedom\\8.0.0\\system.codedom.8.0.0.nupkg.sha512",
+    "C:\\Users\\owenc\\.nuget\\packages\\system.management\\8.0.0\\system.management.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
